@@ -1,0 +1,340 @@
+{
+  "student": {
+    "student_id": "STU-001",
+    "full_name": "Amirah",
+    "email": "amirah@example.com",
+    "study_start_date": "2025-01-01",
+    "target_duration_years": 3,
+    "target_grade_average": 2.0,
+    "study_program": {
+      "program_id": "BSC-CS-001",
+      "program_name": "Computer Science",
+      "degree_type": "Bachelor of Science",
+      "total_ects": 180,
+      "standard_duration_semesters": 6,
+      "semesters": [
+        {
+          "semester_id": "SEM-1",
+          "semester_number": 1,
+          "academic_year": "Year 1",
+          "status": "Completed",
+          "modules": [
+            {
+              "module_id": "MOD-001",
+              "title": "Introduction to Programming",
+              "ects": 12,
+              "module_status": "Completed",
+              "assessments": [
+                {
+                  "assessment_id": "ASM-001",
+                  "title": "Python Programming Exam",
+                  "due_date": "2025-02-10",
+                  "status": "Passed",
+                  "attempt_number": 1,
+                  "assessment_type": "Written Exam",
+                  "exam_date": "2025-02-10",
+                  "duration_minutes": 120,
+                  "grade": {
+                    "grade_value": 2.0,
+                    "feedback": "Good understanding of programming basics.",
+                    "graded_date": "2025-02-20"
+                  }
+                }
+              ]
+            },
+            {
+              "module_id": "MOD-002",
+              "title": "Data Structures",
+              "ects": 12,
+              "module_status": "Completed",
+              "assessments": [
+                {
+                  "assessment_id": "ASM-002",
+                  "title": "Data Structures Portfolio",
+                  "due_date": "2025-04-15",
+                  "status": "Passed",
+                  "attempt_number": 1,
+                  "assessment_type": "Written Assignment",
+                  "submission_date": "2025-04-12",
+                  "word_limit": 3500,
+                  "grade": {
+                    "grade_value": 2.3,
+                    "feedback": "Solid structure and acceptable documentation.",
+                    "graded_date": "2025-04-25"
+                  }
+                }
+              ]
+            },
+            {
+              "module_id": "MOD-003",
+              "title": "Discrete Mathematics",
+              "ects": 12,
+              "module_status": "Completed",
+              "assessments": [
+                {
+                  "assessment_id": "ASM-003",
+                  "title": "Discrete Mathematics Exam",
+                  "due_date": "2025-06-05",
+                  "status": "Passed",
+                  "attempt_number": 1,
+                  "assessment_type": "Written Exam",
+                  "exam_date": "2025-06-05",
+                  "duration_minutes": 120,
+                  "grade": {
+                    "grade_value": 1.7,
+                    "feedback": "Strong performance in logic and proof tasks.",
+                    "graded_date": "2025-06-18"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "semester_id": "SEM-2",
+          "semester_number": 2,
+          "academic_year": "Year 1",
+          "status": "Completed",
+          "modules": [
+            {
+              "module_id": "MOD-004",
+              "title": "Database Systems",
+              "ects": 12,
+              "module_status": "Completed",
+              "assessments": [
+                {
+                  "assessment_id": "ASM-004",
+                  "title": "Database Systems Project",
+                  "due_date": "2025-08-20",
+                  "status": "Passed",
+                  "attempt_number": 1,
+                  "assessment_type": "Written Assignment",
+                  "submission_date": "2025-08-18",
+                  "word_limit": 4000,
+                  "grade": {
+                    "grade_value": 2.4,
+                    "feedback": "Good modelling with room for deeper evaluation.",
+                    "graded_date": "2025-09-01"
+                  }
+                }
+              ]
+            },
+            {
+              "module_id": "MOD-005",
+              "title": "Object-Oriented Programming",
+              "ects": 12,
+              "module_status": "Completed",
+              "assessments": [
+                {
+                  "assessment_id": "ASM-005",
+                  "title": "OOP Portfolio",
+                  "due_date": "2025-10-10",
+                  "status": "Passed",
+                  "attempt_number": 1,
+                  "assessment_type": "Written Assignment",
+                  "submission_date": "2025-10-08",
+                  "word_limit": 3500,
+                  "grade": {
+                    "grade_value": 2.0,
+                    "feedback": "Good object-oriented modelling.",
+                    "graded_date": "2025-10-24"
+                  }
+                }
+              ]
+            },
+            {
+              "module_id": "MOD-006",
+              "title": "Web Development",
+              "ects": 12,
+              "module_status": "Completed",
+              "assessments": [
+                {
+                  "assessment_id": "ASM-006",
+                  "title": "Web Development Assignment",
+                  "due_date": "2025-11-30",
+                  "status": "Passed",
+                  "attempt_number": 1,
+                  "assessment_type": "Written Assignment",
+                  "submission_date": "2025-11-27",
+                  "word_limit": 3000,
+                  "grade": {
+                    "grade_value": 2.1,
+                    "feedback": "Functional prototype and clear documentation.",
+                    "graded_date": "2025-12-10"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "semester_id": "SEM-3",
+          "semester_number": 3,
+          "academic_year": "Year 2",
+          "status": "Active",
+          "modules": [
+            {
+              "module_id": "MOD-007",
+              "title": "Operating Systems",
+              "ects": 12,
+              "module_status": "Completed",
+              "assessments": [
+                {
+                  "assessment_id": "ASM-007",
+                  "title": "Operating Systems Exam",
+                  "due_date": "2026-01-20",
+                  "status": "Passed",
+                  "attempt_number": 1,
+                  "assessment_type": "Written Exam",
+                  "exam_date": "2026-01-20",
+                  "duration_minutes": 120,
+                  "grade": {
+                    "grade_value": 2.2,
+                    "feedback": "Good understanding of core OS concepts.",
+                    "graded_date": "2026-02-02"
+                  }
+                }
+              ]
+            },
+            {
+              "module_id": "MOD-008",
+              "title": "Computer Networks",
+              "ects": 12,
+              "module_status": "Completed",
+              "assessments": [
+                {
+                  "assessment_id": "ASM-008",
+                  "title": "Computer Networks Exam",
+                  "due_date": "2026-02-25",
+                  "status": "Passed",
+                  "attempt_number": 1,
+                  "assessment_type": "Written Exam",
+                  "exam_date": "2026-02-25",
+                  "duration_minutes": 120,
+                  "grade": {
+                    "grade_value": 2.1,
+                    "feedback": "Clear explanations of network models.",
+                    "graded_date": "2026-03-08"
+                  }
+                }
+              ]
+            },
+            {
+              "module_id": "MOD-009",
+              "title": "Software Engineering",
+              "ects": 12,
+              "module_status": "In Progress",
+              "assessments": [
+                {
+                  "assessment_id": "ASM-009",
+                  "title": "Software Engineering Portfolio",
+                  "due_date": "2026-06-30",
+                  "status": "Submitted",
+                  "attempt_number": 1,
+                  "assessment_type": "Written Assignment",
+                  "submission_date": "2026-06-25",
+                  "word_limit": 4000,
+                  "grade": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "semester_id": "SEM-4",
+          "semester_number": 4,
+          "academic_year": "Year 2",
+          "status": "Planned",
+          "modules": [
+            {
+              "module_id": "MOD-010",
+              "title": "Requirements Engineering",
+              "ects": 12,
+              "module_status": "In Progress",
+              "assessments": [
+                {
+                  "assessment_id": "ASM-010",
+                  "title": "Requirements Engineering Exam",
+                  "due_date": "2026-08-15",
+                  "status": "Planned",
+                  "attempt_number": 1,
+                  "assessment_type": "Written Exam",
+                  "exam_date": "2026-08-15",
+                  "duration_minutes": 120,
+                  "grade": null
+                }
+              ]
+            },
+            {
+              "module_id": "MOD-011",
+              "title": "IT Law",
+              "ects": 12,
+              "module_status": "In Progress",
+              "assessments": [
+                {
+                  "assessment_id": "ASM-011",
+                  "title": "IT Law Case Study",
+                  "due_date": "2026-09-10",
+                  "status": "Planned",
+                  "attempt_number": 1,
+                  "assessment_type": "Written Assignment",
+                  "submission_date": "",
+                  "word_limit": 4500,
+                  "grade": null
+                }
+              ]
+            },
+            {
+              "module_id": "MOD-012",
+              "title": "Big Data Technologies",
+              "ects": 12,
+              "module_status": "In Progress",
+              "assessments": [
+                {
+                  "assessment_id": "ASM-012",
+                  "title": "Big Data Technologies Exam",
+                  "due_date": "2026-10-20",
+                  "status": "Planned",
+                  "attempt_number": 1,
+                  "assessment_type": "Written Exam",
+                  "exam_date": "2026-10-20",
+                  "duration_minutes": 120,
+                  "grade": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "semester_id": "SEM-5",
+          "semester_number": 5,
+          "academic_year": "Year 3",
+          "status": "Planned",
+          "modules": [
+            {
+              "module_id": "MOD-013",
+              "title": "Machine Learning",
+              "ects": 12,
+              "module_status": "Not Started",
+              "assessments": []
+            },
+            {
+              "module_id": "MOD-014",
+              "title": "Data Protection and Cybersecurity",
+              "ects": 12,
+              "module_status": "Not Started",
+              "assessments": []
+            },
+            {
+              "module_id": "MOD-015",
+              "title": "Bachelor Thesis Preparation",
+              "ects": 12,
+              "module_status": "Not Started",
+              "assessments": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
