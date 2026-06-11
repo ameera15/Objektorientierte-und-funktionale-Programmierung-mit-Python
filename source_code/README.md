@@ -1,6 +1,6 @@
 # Study Progress Dashboard Prototype
 
-**Student:** Amirah  
+**Student:** Amira Sahraoui      
 **University:** IU International University of Applied Sciences  
 **Course:** Object-Oriented and Functional Programming with Python  
 **Submission type:** Python command-line prototype
